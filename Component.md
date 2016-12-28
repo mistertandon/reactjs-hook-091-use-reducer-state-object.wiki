@@ -1,3 +1,6 @@
+
+	## Component decorator and metadata.
+
 	export const Component: ComponentDecorator = <ComponentDecorator>makeDecorator(
 	    'Component', {
 	      selector: undefined,
