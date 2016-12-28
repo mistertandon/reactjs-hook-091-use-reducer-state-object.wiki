@@ -1,28 +1,28 @@
-/**
- * Component decorator and metadata.
- *
- * @stable
- * @Annotation
- */
-export const Component: ComponentDecorator = <ComponentDecorator>makeDecorator(
-    'Component', {
-      selector: undefined,
-      inputs: undefined,
-      outputs: undefined,
-      host: undefined,
-      exportAs: undefined,
-      moduleId: undefined,
-      providers: undefined,
-      viewProviders: undefined,
-      changeDetection: ChangeDetectionStrategy.Default,
-      queries: undefined,
-      templateUrl: undefined,
-      template: undefined,
-      styleUrls: undefined,
-      styles: undefined,
-      animations: undefined,
-      encapsulation: undefined,
-      interpolation: undefined,
-      entryComponents: undefined
-    },
-    Directive);
+`/**`
+ `* Component decorator and metadata.`
+ `*`
+ `* @stable`
+ `* @Annotation`
+ `*/`
+`export const Component: ComponentDecorator = <ComponentDecorator>makeDecorator(`
+    `'Component', {`
+      `selector: undefined,`
+      `inputs: undefined,`
+      `outputs: undefined,`
+      `host: undefined,`
+      `exportAs: undefined,`
+      `moduleId: undefined,`
+      `providers: undefined,`
+      `viewProviders: undefined,`
+      `changeDetection: ChangeDetectionStrategy.Default,`
+      `queries: undefined,`
+      `templateUrl: undefined,`
+      `template: undefined,`
+      `styleUrls: undefined,`
+      `styles: undefined,`
+      `animations: undefined,`
+      `encapsulation: undefined,`
+      `interpolation: undefined,`
+      `entryComponents: undefined`
+    `},`
+    `Directive);`
