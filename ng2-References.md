@@ -1,8 +1,12 @@
 
-[NgModule](https://github.com/angular/angular/blob/master/modules/%40angular/core/src/metadata/ng_module.ts)
+[NgModule](https://github.com/angular/angular/blob/master/modules/%40angular/core/src/metadata/ng_module.ts) GitHub
 
-[Dependency injection](https://angular.io/docs/ts/latest/guide/dependency-injection.html)
+[Directives](https://github.com/angular/angular/blob/master/modules/%40angular/core/src/metadata/directives.ts) GitHub
 
-[Lifecycle hooks](https://angular.io/docs/ts/latest/guide/lifecycle-hooks.html)
+[Dependency injection](https://angular.io/docs/ts/latest/guide/dependency-injection.html) angular.io
 
-[Directives](https://github.com/angular/angular/blob/master/modules/%40angular/core/src/metadata/directives.ts)
+[Lifecycle hooks](https://angular.io/docs/ts/latest/guide/lifecycle-hooks.html) angular.io
+
+[base href](https://angular.io/docs/ts/latest/guide/router.html#!#base-href) section of the Router chapter to learn why this matters.
+
+[ROUTING & NAVIGATION](https://angular.io/docs/ts/latest/guide/router.html) angular.io
