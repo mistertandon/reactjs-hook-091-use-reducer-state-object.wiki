@@ -1,25 +1,3 @@
+## Type of the NgModule metadata.
 
-	## Component decorator and metadata.
-
-	export const Component: ComponentDecorator = <ComponentDecorator>makeDecorator(
-	    'Component', {
-	      selector: undefined,
-	      inputs: undefined,
-	      outputs: undefined,
-	      host: undefined,
-	      exportAs: undefined,
-	      moduleId: undefined,
-	      providers: undefined,
-	      viewProviders: undefined,
-	      changeDetection: ChangeDetectionStrategy.Default,
-	      queries: undefined,
-	      templateUrl: undefined,
-	      template: undefined,
-	      styleUrls: undefined,
-	      styles: undefined,
-	      animations: undefined,
-	      encapsulation: undefined,
-	      interpolation: undefined,
-	      entryComponents: undefined
-	    },
-	    Directive);
+[NgModule](https://github.com/angular/angular/blob/master/modules/%40angular/core/src/metadata/ng_module.ts) angular Reference
