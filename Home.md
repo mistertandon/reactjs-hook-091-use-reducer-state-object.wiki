@@ -1,1 +1,12 @@
-Welcome to the ng2-expert wiki!
+
+[NgModule](https://github.com/angular/angular/blob/master/modules/%40angular/core/src/metadata/ng_module.ts) GitHub
+
+[Directives](https://github.com/angular/angular/blob/master/modules/%40angular/core/src/metadata/directives.ts) GitHub
+
+[Dependency injection](https://angular.io/docs/ts/latest/guide/dependency-injection.html) angular.io
+
+[Lifecycle hooks](https://angular.io/docs/ts/latest/guide/lifecycle-hooks.html) angular.io
+
+[base href](https://angular.io/docs/ts/latest/guide/router.html#!#base-href) section of the Router chapter to learn why this matters.
+
+[ROUTING & NAVIGATION](https://angular.io/docs/ts/latest/guide/router.html) angular.io
