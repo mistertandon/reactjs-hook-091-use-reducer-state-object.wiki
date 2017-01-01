@@ -10,3 +10,5 @@
 [base href](https://angular.io/docs/ts/latest/guide/router.html#!#base-href) section of the Router chapter to learn why this matters.
 
 [ROUTING & NAVIGATION](https://angular.io/docs/ts/latest/guide/router.html) angular.io
+
+[DISPLAYING DATA](https://angular.io/docs/ts/latest/guide/displaying-data.html) angular.io
