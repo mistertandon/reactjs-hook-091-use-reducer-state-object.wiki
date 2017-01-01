@@ -7,11 +7,10 @@
 
 [Lifecycle hooks](https://angular.io/docs/ts/latest/guide/lifecycle-hooks.html) angular.io
 
-
 [ROUTING & NAVIGATION](https://angular.io/docs/ts/latest/guide/router.html) angular.io
-
 * [base href](https://angular.io/docs/ts/latest/guide/router.html#!#base-href) section of the Router chapter to learn why this matters.
 
-[DISPLAYING DATA](https://angular.io/docs/ts/latest/guide/displaying-data.html) angular.io
-
-[TEMPLATE SYNTAX](https://angular.io/docs/ts/latest/guide/template-syntax.html) angular.io
+[FORMS](https://angular.io/docs/ts/latest/guide/forms.html) angular.io
+* [DISPLAYING DATA](https://angular.io/docs/ts/latest/guide/displaying-data.html) angular.io
+* [TEMPLATE SYNTAX](https://angular.io/docs/ts/latest/guide/template-syntax.html) angular.io
+* [USER INPUT](https://angular.io/docs/ts/latest/guide/user-input.html) angular.io
