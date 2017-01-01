@@ -13,5 +13,6 @@
 [FORMS](https://angular.io/docs/ts/latest/guide/forms.html) angular.io
 * [DISPLAYING DATA](https://angular.io/docs/ts/latest/guide/displaying-data.html) taught us Property Binding.
 * [TEMPLATE SYNTAX](https://angular.io/docs/ts/latest/guide/template-syntax.html) angular.io
+* * [Template reference variables](https://angular.io/docs/ts/latest/guide/template-syntax.html#!#ref-vars)
 * [USER INPUT](https://angular.io/docs/ts/latest/guide/user-input.html) showed us how to listen for DOM events with an Event Binding and how to update a component property with the displayed value.
 * [Track change-state and validity with ngModel](https://angular.io/docs/ts/latest/guide/forms.html#!#track-change-state-and-validity-with-_ngmodel_-)
